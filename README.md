@@ -1,1 +1,8 @@
 # ece-5831-2026-assignments
+
+Name: Amelia Nguyen (Full Name: Thuy-Anh Nguyen)
+Email: anhthng@umich.edu
+
+This repo is created for ECE 5831 2026 class.
+
+*  Folder **A_02**: Homework #2 - Python NumPy Tutorial
