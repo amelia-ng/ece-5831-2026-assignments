@@ -6,4 +6,5 @@ Email: anhthng@umich.edu
 
 This repo is created for ECE 5831 2026 class.
 
-*  Folder **A_02**: Homework #2 - Python NumPy Tutorial
+* **A_02**: Homework #2 - Python NumPy Tutorial
+* **A_03**: Homework #3 - LogicGate
