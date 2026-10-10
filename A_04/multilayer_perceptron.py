@@ -1,5 +1,3 @@
-# Logic Gate Implementation with Perceptron
-
 import numpy as np
 
 ## input : 3 neurons
