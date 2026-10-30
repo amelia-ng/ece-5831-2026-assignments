@@ -9,3 +9,5 @@ This repo is created for ECE 5831 2026 class.
 * **A_02**: Homework #2 - Python NumPy Tutorial
 * **A_03**: Homework #3 - LogicGate
 * **A_04**: Homework #4 - Multilayper Perceptron
+* **A_05**: Homework #5 - Forward Propagation Implementation
+* **A_06**: Homework #6 - Numerical Gradient

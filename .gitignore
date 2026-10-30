@@ -1,2 +1,0 @@
-echo ".venv/" >> .gitignore
-echo "L6_Code_Demo/" >> .gitignore
