@@ -2,3 +2,4 @@ echo ".venv/" >> .gitignore
 echo "L6_Code_Demo/" >> .gitignore
 echo "L7_Code_Demo/" >> .gitignore
 echo "L8_Code_Demo/" >> .gitignore
+echo "L9_Code_Demo/" >> .gitignore
