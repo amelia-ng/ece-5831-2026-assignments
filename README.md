@@ -11,3 +11,6 @@ This repo is created for ECE 5831 2026 class.
 * **A_04**: Homework #4 - Multilayper Perceptron
 * **A_05**: Homework #5 - Forward Propagation Implementation
 * **A_06**: Homework #6 - Numerical Gradient
+* **A_07**: Homework #7 - Neural Network with Back Propagation
+* **A_08**: Homework #8 - Keras Neural Network and CNN
+* **Code_Demo**: Lecture Code Demo and Datasets
