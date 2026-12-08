@@ -13,4 +13,6 @@ This repo is created for ECE 5831 2026 class.
 * **A_06**: Homework #6 - Numerical Gradient
 * **A_07**: Homework #7 - Neural Network with Back Propagation
 * **A_08**: Homework #8 - Keras Neural Network and CNN
+* **A_09**: Homework #9 - Data Augmentation, Transfer Learning, and Text Processing
+* **A_10**: Homework #10 - Binary Classification and Regression
 * **Code_Demo**: Lecture Code Demo and Datasets
